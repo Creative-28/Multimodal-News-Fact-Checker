@@ -1,4 +1,4 @@
-# 项目实施计划（AI 执行版）
+# 项目实施计划
 
 ## 一、项目目标与初期范围
 
@@ -41,7 +41,7 @@
 
 | 项目 | 状态 |
 |---|---|
-| 第一版代码 | 已就位：代码位于 `code/`，版本标识 commit `9c6664d5` |
+| 第一版代码 | 已就位：代码位于 `code/`，版本标识：第一版定稿 commit `9ed8b87` |
 | 依赖安装 | 已完成：Python 3.10.11＋venv，按 `requirements.txt` 安装 |
 | 模型与搜索配置 | 已配置：Qwen3-VL-Plus（OpenAI 兼容接口）＋ Serper Google 搜索 |
 | 单条图文核验 | 已跑通：产出 `out/fact-check/report.md` 与 `report.pdf`，结论 REFUTED |
