@@ -1,8 +1,7 @@
 FROM python:3.10-bookworm
 
-MAINTAINER Mark Rothermel "mark.rothermel@tu-darmstadt.de"
 
-WORKDIR /defame
+WORKDIR /factcheck
 
 # Install all CPU and GPU requirements plus package additions
 COPY requirements.txt requirements.txt
@@ -15,7 +14,7 @@ RUN python -c "import nltk; nltk.download('wordnet')"
 RUN apt update
 RUN apt -y install nano  # CLI text editor to enable API key insertion
 
-WORKDIR /defame
+WORKDIR /factcheck
 COPY . .
 
 # Prevent Python from writing pyc files

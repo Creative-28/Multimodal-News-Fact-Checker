@@ -1,6 +1,6 @@
 import time
 
-from defame.tools.search.knowledge_base import KnowledgeBase
+from factcheck.tools.search.knowledge_base import KnowledgeBase
 
 # Instantiate the KnowledgeBase
 kb = KnowledgeBase(variant="dev")

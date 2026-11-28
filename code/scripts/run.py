@@ -1,7 +1,7 @@
 """Minimal running example for a multimodal fact-check."""
 
-from defame.fact_checker import FactChecker
-from defame.common import Image
+from factcheck.fact_checker import FactChecker
+from factcheck.common import Image
 
 
 fact_checker = FactChecker(llm="qwen3_vl_plus")

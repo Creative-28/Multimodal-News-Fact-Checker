@@ -5,39 +5,39 @@ from pathlib import Path
 import yaml
 import json
 
-from defame.utils.plot import plot_grouped_bar_chart, COLOR_PALETTE, plot_histogram_comparison
-from defame.eval.averitec.score import AVeriTeCEvaluator
+from factcheck.utils.plot import plot_grouped_bar_chart, COLOR_PALETTE, plot_histogram_comparison
+from factcheck.eval.averitec.score import AVeriTeCEvaluator
 from tqdm import tqdm
 
 to_compare = [
     {
         "legend_label": "Llama 3 (70B) SI",
-        "experiment_dir": "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/2024-07-25_15-22_llama3_70b",
+        "experiment_dir": "./out/averitec/2024-07-25_15-22_llama3_70b",
         "color": "light-gray",
     },
     {
         "legend_label": "Llama 3 (70B) MI",
-        "experiment_dir": "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/2024-08-02_13-38_llama3_70b",
+        "experiment_dir": "./out/averitec/2024-08-02_13-38_llama3_70b",
         "color": "mid-gray",
     },
     {
         "legend_label": "GPT-4o mini SI",
-        "experiment_dir": "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/2024-07-25_15-23_gpt_4o_mini",
+        "experiment_dir": "./out/averitec/2024-07-25_15-23_gpt_4o_mini",
         "color": "orange",
     },
     {
         "legend_label": "GPT-4o mini MI",
-        "experiment_dir": "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/2024-08-02_08-57_gpt_4o_mini",
+        "experiment_dir": "./out/averitec/2024-08-02_08-57_gpt_4o_mini",
         "color": "yellow-orange",
     },
     {
         "legend_label": "GPT-4o SI",
-        "experiment_dir": "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/2024-07-25_15-23_gpt_4o",
+        "experiment_dir": "./out/averitec/2024-07-25_15-23_gpt_4o",
         "color": "dark-blue",
     },
     {
         "legend_label": "GPT-4o MI",
-        "experiment_dir": "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/2024-07-29_14-33_gpt_4o",
+        "experiment_dir": "./out/averitec/2024-07-29_14-33_gpt_4o",
         "color": "light-blue",
     },
 ]
@@ -74,14 +74,14 @@ plot_grouped_bar_chart(
     y_label="AVeriTeC score",
     show_values=False,
     colors=colors,
-    save_path="/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/score_comparison.pdf"
+    save_path="./out/averitec/score_comparison.pdf"
 )
 
 # Plot Hungarian METEOR distribution comparison
 
 # Load the dec set
 scorer = AVeriTeCEvaluator()
-dataset_path = "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/data/raw/AVeriTeC/dev.json"
+dataset_path = "data/AVeriTeC/dev.json"
 with open(dataset_path) as f:
     dev_set = json.load(f)
 
@@ -104,6 +104,6 @@ plot_histogram_comparison(
     hist_range=(0, 1),
     colors=colors,
     secondary_labels=["Llama 3 (70B)", "GPT-4o mini", "GPT 4o"],
-    save_path="/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/mr74vahu/MAFC/out/averitec/meteor_comparison.pdf",
+    save_path="./out/averitec/meteor_comparison.pdf",
     h_line_at=0.25,
 )

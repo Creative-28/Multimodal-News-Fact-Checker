@@ -1,7 +1,7 @@
 import warnings
 from multiprocessing import set_start_method
 
-from defame.eval.evaluate import evaluate
+from factcheck.eval.evaluate import evaluate
 
 warnings.filterwarnings("ignore")
 

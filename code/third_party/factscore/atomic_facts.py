@@ -1,6 +1,5 @@
 # Copyright 2024 Google LLC
 #
-# Minor modifications applied by Technical University of Darmstadt, FG Multimodal Grounded Learning.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -28,8 +27,8 @@ import spacy
 #from absl import app
 from nltk import tokenize
 
-from defame.utils.parsing import replace
-from defame.common import modeling
+from factcheck.utils.parsing import replace
+from factcheck.common import modeling
 from config.globals import api_keys
 
 

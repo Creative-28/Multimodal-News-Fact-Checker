@@ -1,13 +1,13 @@
 services:
-  defame:
-    image: tudamailab/defame:icml
+  app:
+    image: factcheck:latest
     build: .
     ports:
       - "3002"
     stdin_open: true
     tty: true
   firecrawl:
-    image: tudamailab/firecrawl
+    image: firecrawl:local
     build: ./third_party/firecrawl
     ports:
       - "3002:3002"

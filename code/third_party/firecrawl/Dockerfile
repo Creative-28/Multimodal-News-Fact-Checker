@@ -1,6 +1,5 @@
-FROM debian:bookworm-slim
+﻿FROM debian:bookworm-slim
 
-MAINTAINER Mark Rothermel "mark.rothermel@tu-darmstadt.de"
 
 WORKDIR /
 

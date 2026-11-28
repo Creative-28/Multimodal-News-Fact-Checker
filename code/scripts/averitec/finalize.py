@@ -1,6 +1,6 @@
 from eval.averitec.benchmark import AVeriTeC
-from defame.eval.evaluate import finalize_evaluation
-from defame.utils.utils import load_experiment_parameters
+from factcheck.eval.evaluate import finalize_evaluation
+from factcheck.utils.utils import load_experiment_parameters
 
 experiment_dir = ""
 

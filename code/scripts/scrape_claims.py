@@ -2,7 +2,7 @@ import requests
 import json
 from datetime import datetime
 from config.globals import api_keys
-from defame.tools.search.remote_search_api import scrape
+from factcheck.tools.search.remote_search_api import scrape
 
 # Google Fact Check API endpoint
 FACT_CHECK_API_URL = "https://factchecktools.googleapis.com/v1alpha1/claims:search"

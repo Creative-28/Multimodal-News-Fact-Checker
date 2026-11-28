@@ -4,7 +4,7 @@
 import pandas as pd
 from tqdm import tqdm
 
-from defame.common.modeling import Model
+from factcheck.common.modeling import Model
 from config.globals import data_root_dir
 
 llm = Model("gpt_4o")

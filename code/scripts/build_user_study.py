@@ -7,7 +7,7 @@ from markdown_pdf import MarkdownPdf, Section
 import pandas as pd
 
 EXPERIMENT_DIRS = [
-    "/pfss/mlde/workspaces/mlde_wsp_Rohrbach/users/tb17xity/InFact/out/verite/summary/dynamic/gpt_4o/2024-11-12_08-26 default_config-acc-81-full",
+    "./out/verite/summary/dynamic/gpt_4o/2024-11-12_08-26 default_config-acc-81-full",
 ]
 
 ONLY_SUCCESS_CASES = True
@@ -52,7 +52,7 @@ for exp_dir in EXPERIMENT_DIRS:
         pdf = MarkdownPdf(toc_level=0)
         pdf.add_section(Section(content, toc=False, root=(fc_dir / fact_check).as_posix()))
 
-        pdf.meta["title"] = "MInFact User Study"
+        pdf.meta["title"] = "User Study"
         pdf.save(target_dir / "rendered.pdf")
 
         idx += 1

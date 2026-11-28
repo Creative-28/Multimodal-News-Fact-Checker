@@ -1,4 +1,4 @@
-from defame.common.logger import Logger
+from factcheck.common.logger import Logger
 from pathlib import Path
 import json
 
